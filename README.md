@@ -12,6 +12,15 @@ pip install pdfmd
 uv tool install pdfmd
 ```
 
+> **Python 3.15:** not supported yet. pymupdf4llm's dependency `onnxruntime`
+> has no 3.15 wheels, so the install fails or ends up without `pymupdf4llm`.
+> If 3.15 is your default Python, install with 3.14:
+>
+> ```bash
+> uv tool install --reinstall --python 3.14 pdfmd
+> uvx --python 3.14 pdfmd input.pdf
+> ```
+
 For development:
 
 ```bash
