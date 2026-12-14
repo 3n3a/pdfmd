@@ -43,8 +43,9 @@ pdfmd input.pdf --force-ocr --ocr-lang eng+deu   # OCR every page
 pdfmd input.pdf --legacy                 # pre-2.0 heuristic engine
 ```
 
-Requires Python 3.11+. OCR uses Tesseract if installed; `pip install rapidocr`
-for better results. Parser messages go to stderr (`-q` silences them).
+Requires Python 3.11+. OCR uses RapidOCR (installed as a dependency) for text
+detection, plus Tesseract if it is installed. Parser messages go to stderr
+(`-q` silences them).
 
 Run `pdfmd --help` for all options.
 
