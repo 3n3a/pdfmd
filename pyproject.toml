@@ -4,12 +4,12 @@ build-backend = "hatchling.build"
 
 [project]
 name = "pdfmd"
-version = "0.2.1"
+version = "0.3.0"
 description = "Convert PDF files to Markdown using pymupdf4llm"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
-    "pymupdf4llm",
+    "pymupdf4llm>=2.2",
 ]
 
 [project.scripts]
